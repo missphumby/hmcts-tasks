@@ -4,6 +4,11 @@ A full-stack task management application built with React, Express, and Sequeliz
 The system allows users to create, view, update, and delete tasks with validation and clear user feedback.
 
 ---
+### Task Form
+![Form screenshot](./frontend/src/assets/taskform.png)
+
+### Tasks List
+![Tasks Screenshot](./frontend/src/assets/tasks.png)
 
 ## Tech Stack
 
